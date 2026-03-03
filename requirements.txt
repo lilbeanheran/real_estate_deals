@@ -1,0 +1,7 @@
+requests
+psycopg2-binary
+SQLAlchemy>=2.0
+numpy
+pandas
+python-dotenv
+twilio
